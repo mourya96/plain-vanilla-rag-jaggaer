@@ -1,0 +1,43 @@
+{
+  "ragas_scores": {
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null
+  },
+  "citation_summary": {
+    "avg_precision": 0.5,
+    "avg_recall": 0.25,
+    "avg_f1": 0.3333
+  },
+  "unanswerable_scores": {
+    "unanswerable_accuracy": 1.0,
+    "answerable_accuracy": 1.0,
+    "unanswerable_total": 1,
+    "answerable_total": 1
+  },
+  "per_sample": [
+    {
+      "question": "What are the duties of the Commanding Officer?",
+      "is_unanswerable": false,
+      "answer": "The Commanding Officer or Battery Commander is responsible for supervising and controlling the duties of those under their command [Source 1]. This includes responsibility for training, administration, health, discipline, efficiency, and the maintenance of accounts within their establishment or battery [Source 1]. They are also responsible for the security of buildings, armament, equipment, and other stores under their charge, ensuring they are complete, serviceable, and conform to the latest pattern and scale without deviation unless sanctioned by the Government [Source 1].\n\nAdditionally, the Commanding Officer or Battery Commander must:\n1. Bring to the notice of the Administrative authority any defects, losses, or damages that they have been unable to rectify [Source 1].\n2. Ensure that no sailor or civilian employee unfit for duty is retained in the service [Source 1].\n3. Be guided by Chapter 3 of the Regulations for the Navy Part I in the performance of their duties [Source 3].",
+      "cited_sources": [
+        "RegsNavyIV.pdf, Page 31"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "citation_f1": 0.6667,
+      "is_refusal": false
+    },
+    {
+      "question": "What is the GDP growth rate of India in 2024?",
+      "is_unanswerable": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "cited_sources": [],
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0,
+      "is_refusal": true
+    }
+  ]
+}
